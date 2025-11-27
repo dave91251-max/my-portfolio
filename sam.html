@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Categories</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Custom animations */
+    .card-hover {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 20px 35px rgba(0,0,0,0.25);
+    }
+  </style>
+
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center min-h-screen p-4">
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl w-full">
+
+    <!-- Sedans (Toyota) -->
+    <div class="bg-orange-500 p-8 text-white rounded-2xl card-hover">
+      <div class="mb-6 flex justify-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9d/Toyota_car_logo.png"
+             class="w-20 h-20 opacity-90" alt="Toyota Logo">
+      </div>
+
+      <h2 class="text-3xl font-bold text-center mb-4">SEDANS</h2>
+
+      <p class="mb-6 text-sm leading-relaxed text-center">
+        Choose a sedan for its affordability and excellent fuel economy.
+        Ideal for cruising in the city or your next road trip.
+      </p>
+
+      <div class="text-center">
+        <a href="https://www.toyota.com" target="_blank"
+           class="inline-block bg-white text-orange-500 font-semibold px-8 py-2 rounded-full hover:bg-gray-200 transition">
+          Learn More
+        </a>
+      </div>
+    </div>
+
+    <!-- SUVs (BMW) -->
+    <div class="bg-teal-600 p-8 text-white rounded-2xl card-hover">
+      <div class="mb-6 flex justify-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg"
+             class="w-20 h-20 opacity-90" alt="BMW Logo">
+      </div>
+
+      <h2 class="text-3xl font-bold text-center mb-4">SUVS</h2>
+
+      <p class="mb-6 text-sm leading-relaxed text-center">
+        Take an SUV for its spacious interior, power, and versatility.
+        Perfect for family vacations and off-road adventures.
+      </p>
+
+      <div class="text-center">
+        <a href="https://www.bmw.com" target="_blank"
+           class="inline-block bg-white text-teal-600 font-semibold px-8 py-2 rounded-full hover:bg-gray-200 transition">
+          Learn More
+        </a>
+      </div>
+    </div>
+
+    <!-- Luxury (Tesla) -->
+    <div class="bg-cyan-900 p-8 text-white rounded-2xl card-hover">
+      <div class="mb-6 flex justify-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg"
+             class="w-20 h-20 opacity-90" alt="Tesla Logo">
+      </div>
+
+      <h2 class="text-3xl font-bold text-center mb-4">LUXURY</h2>
+
+      <p class="mb-6 text-sm leading-relaxed text-center">
+        Cruise in the best car brands without bloated prices.
+        Enjoy premium comfort, technology, and style.
+      </p>
+
+      <div class="text-center">
+        <a href="https://www.tesla.com" target="_blank"
+           class="inline-block bg-white text-cyan-900 font-semibold px-8 py-2 rounded-full hover:bg-gray-200 transition">
+          Learn More
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
